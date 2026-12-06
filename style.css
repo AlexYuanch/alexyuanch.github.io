@@ -116,6 +116,9 @@ html[data-motion="on"] .street{transition:filter .3s ease}
 .work{background:#f1f1f1;color:#121212;padding:clamp(39px,4.5vw,72px) 0 clamp(47px,4.7vw,75px)}
 .section-head{justify-content:space-between;gap:12px;margin-bottom:24px}
 .section-head h2{font:800 clamp(42px,4.5vw,71px)/.95 var(--display);text-transform:uppercase;letter-spacing:-.035em}
+.publications{background:#f1f1f1;color:#121212}
+.publications .section-head{align-items:baseline;flex-wrap:wrap;margin-bottom:0;padding-block:clamp(26px,3.4vw,52px);border-bottom:1px solid #aaa}
+.publications p{font-size:15px;color:#555}
 .minor-link{font-size:12px}
 .project-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(15px,2vw,30px)}
 .project{min-width:0;display:flex;flex-direction:column;align-items:flex-start}
@@ -179,10 +182,12 @@ html[lang="zh-CN"] .interest-frame strong{font-size:clamp(21px,2.35vw,35px)}
   .interest-gallery{gap:9px;grid-template-rows:205px 165px}
   .interest-frame figcaption{bottom:10px;left:11px}
 }
-@media(max-width:600px){
+@media(max-width:700px){
   .header-inner{flex-wrap:wrap;gap:0 12px;min-height:64px;padding-block:9px 0}
   .brand{font-size:16px}.mark{font-size:22px}.languages{margin-left:auto}
-  .mast nav{order:3;width:100%;gap:20px;font-size:12px}.mast nav a{padding-block:7px 9px}
+  .mast nav{order:3;width:100%;flex-wrap:wrap;gap:0 clamp(8px,2.5vw,20px);font-size:12px}.mast nav a{padding-block:7px 9px}
+}
+@media(max-width:600px){
   .cover-inner{padding:22px 0 20px;gap:17px}
   h1{font-size:clamp(65px,14vw,85px)}.bio{font-size:14px;line-height:1.45}.affiliation{font-size:9px}
   .cover-links{gap:17px;margin-top:11px}.button{padding:8px 12px}
